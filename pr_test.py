@@ -32,7 +32,7 @@ while keep_playing:
     amount = get_positive_integer_input("How many powers of two would you like?")
     if amount is not None:
         print(powers_of_2(amount))
-        if input("again?").lower() not in ["y", "yes"]:
+        if input("again? ").lower() not in ["y", "yes"]:
             # stop playing if the user wants to stop
             keep_playing = False
     else:
